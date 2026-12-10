@@ -499,5 +499,22 @@
         "removed_files": []
       }
     ]
+  },
+  {
+    "tag": "v4.8",
+    "version": "4.8",
+    "label": "v4.8 · 前瞻推演、AIHOT接入与栏目语义重构",
+    "prerelease": false,
+    "primary_asset": "daily-briefing-v4.8.zip",
+    "assets": [
+      {
+        "original": "daily-briefing-v4.8.zip",
+        "asset": "daily-briefing-v4.8.zip",
+        "original_sha256": "dc17125813553f3104eba51edfccea3e95ead5a82c63bc8128455eb5339023cf",
+        "sha256": "dc17125813553f3104eba51edfccea3e95ead5a82c63bc8128455eb5339023cf",
+        "bytes": 236403,
+        "removed_files": []
+      }
+    ]
   }
 ]

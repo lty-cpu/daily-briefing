@@ -4,7 +4,7 @@
 
 ## 版本与下载
 
-当前稳定版：v4.3。v4.4 为开发测试版，真实研究覆盖与正常耗时验收尚未完全通过。
+当前稳定版：v4.8（含前瞻推演、A股标的映射、AIHOT 首选接入与栏目语义重构）。v4.4 为历史实验分支版本。
 
 | 顺序 | 版本 | 状态 |
 |---|---|---|
@@ -32,6 +32,7 @@
 | 22 | [v4.2](https://github.com/lty-cpu/daily-briefing/releases/tag/v4.2) | 历史发行 |
 | 23 | [v4.3](https://github.com/lty-cpu/daily-briefing/releases/tag/v4.3) | 历史发行 |
 | 24 | [v4.4](https://github.com/lty-cpu/daily-briefing/releases/tag/v4.4) | 开发测试版 |
+| 25 | [v4.8](https://github.com/lty-cpu/daily-briefing/releases/tag/v4.8) | 最新稳定版 |
 
 
 ## 使用
